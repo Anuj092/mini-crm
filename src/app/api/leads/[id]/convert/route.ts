@@ -1,4 +1,4 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
 import { db } from '@/lib/db';
 import { requireAuth } from '@/lib/rbac';
@@ -10,13 +10,13 @@ const ConvertSchema = z.object({
 });
 
 export async function POST(
-  request: Request,
-  { params }: { params: { id: string } }
+  request: NextRequest,
+  context: { params: Promise<{ id: string }> }
 ) {
-  const auth = requireAuth();
+  const auth = await requireAuth();
   if (auth instanceof NextResponse) return auth;
   const { user } = auth;
-  const id = params.id;
+  const { id } = await context.params;
   const data = await db.read();
   const lead = data.leads.find(l => l.id === id);
   if (!lead) return NextResponse.json({ error: 'Lead not found' }, { status: 404 });

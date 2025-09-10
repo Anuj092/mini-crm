@@ -12,7 +12,7 @@ status: z.enum(['New', 'Contacted', 'Qualified']).optional().default('New'),
 });
 
 export async function GET() {
-const auth = requireAuth();
+const auth = await requireAuth();
 if (auth instanceof NextResponse) return auth;
 const { user } = auth;
 const data = await db.read();
@@ -23,7 +23,7 @@ return NextResponse.json(leads);
 }
 
 export async function POST(request: Request) {
-const auth = requireAuth();
+const auth = await requireAuth();
 if (auth instanceof NextResponse) return auth;
 const { user } = auth;
 try {

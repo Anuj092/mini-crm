@@ -35,11 +35,12 @@ export async function comparePassword(plain: string, hashed: string): Promise<bo
 return bcrypt.compare(plain, hashed);
 }
 
-export function getTokenFromRequest(): string | null {
-const cookieStore = cookies();
+export async function getTokenFromRequest(): Promise<string | null> {
+const cookieStore = await cookies();
 const cookieToken = cookieStore.get('token')?.value;
 if (cookieToken) return cookieToken;
-const authHeader = headers().get('authorization');
+const hdrs = await headers();
+const authHeader = hdrs.get('authorization');
 if (authHeader && authHeader.startsWith('Bearer ')) return authHeader.substring(7);
 return null;
 }
