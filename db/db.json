@@ -1,0 +1,174 @@
+{
+  "users": [
+    {
+      "id": "qEP3ftQ0",
+      "name": "Anuj",
+      "email": "vognizeydu@gufum.com",
+      "password": "$2b$10$.Ui2oXkpbiMjnHBeRLZ4muAku/R4vQx4BvsJYm1lYbi/cBV5SeYsq",
+      "role": "rep"
+    },
+    {
+      "id": "BU98GB1w",
+      "name": "A Mishra",
+      "email": "www.anuj713@gmail.com",
+      "password": "$2b$10$tTCk/Jr8dmmXaCGzqu8UG.o6090QVV5BD.uG5DZdPaR/.NN9C63Qe",
+      "role": "manager"
+    }
+  ],
+  "leads": [
+    {
+      "id": "JZZdaXJj",
+      "name": "Aman Kumar",
+      "email": "vognizeydu@gufum.com",
+      "phone": "1234567891",
+      "status": "Qualified",
+      "ownerId": "qEP3ftQ0"
+    },
+    {
+      "id": "F4W_NMAs",
+      "name": "Raj",
+      "email": "raj415@gmail.com",
+      "phone": "0987654321",
+      "status": "Contacted",
+      "ownerId": "BU98GB1w"
+    },
+    {
+      "id": "Hi3VSGdH",
+      "name": "Anuj Mishra",
+      "email": "anujmishra98200@gmail.com",
+      "phone": "6393119851",
+      "status": "Qualified",
+      "ownerId": "BU98GB1w"
+    },
+    {
+      "id": "v8Fv5lON",
+      "name": "Aditya kumar",
+      "email": "aditya83@gmail.com",
+      "phone": "0110110110",
+      "status": "Contacted",
+      "ownerId": "qEP3ftQ0"
+    },
+    {
+      "id": "AFRBRC3v",
+      "name": "Navin",
+      "email": "navin872@gmail.com",
+      "phone": "0909988988",
+      "status": "New",
+      "ownerId": "qEP3ftQ0"
+    },
+    {
+      "id": "Qi8F3M78",
+      "name": "Akash",
+      "email": "akm7@gmail.com",
+      "phone": "8794797394",
+      "status": "New",
+      "ownerId": "qEP3ftQ0"
+    },
+    {
+      "id": "fvwNrMtr",
+      "name": "Sambrant",
+      "email": "sma45@gmail.com",
+      "phone": "9878628384",
+      "status": "New",
+      "ownerId": "qEP3ftQ0"
+    },
+    {
+      "id": "Ei6wfd2W",
+      "name": "Saurya",
+      "email": "saurya87@gmail.com",
+      "phone": "7797388788",
+      "status": "New",
+      "ownerId": "qEP3ftQ0"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "mxIDSt_o",
+      "title": "Aman Kumar – Opportunity",
+      "value": 1,
+      "stage": "Discovery",
+      "ownerId": "qEP3ftQ0",
+      "leadId": "JZZdaXJj"
+    },
+    {
+      "id": "hWfRur96",
+      "title": "Raj – Opportunity",
+      "value": 2,
+      "stage": "Won",
+      "ownerId": "qEP3ftQ0",
+      "leadId": "JZZdaXJj"
+    },
+    {
+      "id": "WHpkQWP5",
+      "title": "Anuj Mishra – Opportunity",
+      "value": 1,
+      "stage": "Won",
+      "ownerId": "BU98GB1w",
+      "leadId": "Hi3VSGdH"
+    },
+    {
+      "id": "5DDxPPj1",
+      "title": "T Raman",
+      "value": 0,
+      "stage": "Proposal",
+      "ownerId": "qEP3ftQ0",
+      "leadId": ""
+    },
+    {
+      "id": "CZXawo5H",
+      "title": "Vishal",
+      "value": 0,
+      "stage": "Lost",
+      "ownerId": "qEP3ftQ0",
+      "leadId": ""
+    },
+    {
+      "id": "liSxfeaE",
+      "title": "Satvik",
+      "value": 0,
+      "stage": "Discovery",
+      "ownerId": "qEP3ftQ0",
+      "leadId": ""
+    },
+    {
+      "id": "7OwIqCDV",
+      "title": "Samarth",
+      "value": 3,
+      "stage": "Won",
+      "ownerId": "qEP3ftQ0",
+      "leadId": ""
+    },
+    {
+      "id": "4Eadc-5d",
+      "title": "Shyam",
+      "value": 4,
+      "stage": "Proposal",
+      "ownerId": "qEP3ftQ0",
+      "leadId": ""
+    },
+    {
+      "id": "H9lEFg0N",
+      "title": "Ranjeet",
+      "value": 0,
+      "stage": "Lost",
+      "ownerId": "qEP3ftQ0",
+      "leadId": ""
+    },
+    {
+      "id": "I5gK1qwc",
+      "title": "Atharva",
+      "value": 1,
+      "stage": "Won",
+      "ownerId": "qEP3ftQ0",
+      "leadId": ""
+    },
+    {
+      "id": "QFhvo5ur",
+      "title": "Kritartha",
+      "value": 1,
+      "stage": "Proposal",
+      "ownerId": "qEP3ftQ0",
+      "leadId": ""
+    }
+  ]
+}
